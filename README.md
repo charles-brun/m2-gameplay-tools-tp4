@@ -16,4 +16,5 @@ The weight increases the forces applied to the boid from a specific behaviour.
 ## Evolutions
 
 The Grid3D object should be used to divide the cube with chunks. This would greatly improve performances by cutting the boids individual parsing to their chunks neighbours only.
+
 Object avoidance should be implemented. This would permit adding walls to the cube and remove the infinite wrapping, also making the simulation more interesting with obstacles within the cube.
